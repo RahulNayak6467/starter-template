@@ -22,7 +22,7 @@
     "migrate:test:up": "node --env-file-if-exists=../../.env.test scripts/migrate-test.mjs"
   },
   "dependencies": {
-    "node-pg-migrate": "9.0.0",
+    "node-pg-migrate": "9.0.1",
     "pg": "8.23.1"
   },
   "devDependencies": {
